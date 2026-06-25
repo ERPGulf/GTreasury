@@ -1,6 +1,6 @@
 ### GTreasury
 
-Treasury module for ERPNext by ERPGulf
+Treasury module for ERPNext by ERPGulf.com
 
 ### Installation
 
